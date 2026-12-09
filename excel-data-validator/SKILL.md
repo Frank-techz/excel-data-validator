@@ -1,6 +1,8 @@
-name: excel-data-validator
-description: Validates and cleans Excel spreadsheets. Use when checking missing values, duplicate records, conflicting IDs, incorrect dates, invalid amounts or preparing data for reporting.
 ---
+name: excel-data-validator
+description: Use this skill whenever a user asks to check, clean, validate or audit an Excel spreadsheet or XLSX workbook for data quality issues. Detect duplicates, missing values, conflicting IDs, incorrect dates, invalid amounts and formatting errors. Return a cleaned workbook and validation report.
+---
+
 
 # Excel Data Validator
 
