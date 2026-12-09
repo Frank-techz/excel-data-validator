@@ -76,6 +76,18 @@ Example request:
 
 The tool must support reading and writing Excel files.
 
+## Final verification
+
+The revised skill was installed in Codex and tested without explicitly naming it in the prompt.
+
+- Automatic skill discovery: Passed
+- Skill execution: Passed
+- Record reconciliation: Passed
+- Identifier preservation: Passed
+- All four required worksheets generated: Passed
+
+The skill can be downloaded from this repository and used independently in Codex.
+
 ## Limitations
 
 Business-specific validation rules may require additional information. Complex formulas and workbook structures should be reviewed manually.
