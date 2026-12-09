@@ -1,5 +1,3 @@
-
----
 name: excel-data-validator
 description: Validates and cleans Excel spreadsheets. Use when checking missing values, duplicate records, conflicting IDs, incorrect dates, invalid amounts or preparing data for reporting.
 ---
